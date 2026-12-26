@@ -35,15 +35,15 @@ reqwest = { version = "0.13.5", default-features = false, features = ["rustls-no
 ring = "0.17.14"
 rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12", "logging"] }
 rustls-native-certs = "0.8.5"
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 serde-saphyr = "2.2.0"
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 serde_path_to_error = "0.1.20"
 sha2 = "0.11.2"
 sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "tls-rustls-ring-native-roots", "postgres", "mysql", "any", "migrate", "macros"] }
 surge-ping = "0.9.1"
-thiserror = "2.0.21"
-tokio = { version = "1.54.0", features = ["rt", "rt-multi-thread", "macros", "net", "time", "signal", "sync", "io-util", "fs"] }
+thiserror = "2.0.24"
+tokio = { version = "1.55.0", features = ["rt", "rt-multi-thread", "macros", "net", "time", "signal", "sync", "io-util", "fs"] }
 tokio-rustls = { version = "0.26.6", default-features = false, features = ["ring", "tls12", "logging"] }
 tokio-util = { version = "0.7.20", features = ["rt"] }
 tower-http = { version = "0.7.1", default-features = false, features = ["cors"] }
@@ -53,7 +53,7 @@ url = "2.5.9"
 x509-parser = { version = "0.18.1", default-features = false }
 
 [dev-dependencies]
-tokio = { version = "1.54.0", features = ["test-util"] }
+tokio = { version = "1.55.0", features = ["test-util"] }
 
 [profile.release]
 opt-level = "s"
